@@ -1,0 +1,4 @@
+interface:
+  display_name: "download-paper-cx"
+  short_description: "学校论文检索与邮箱文献传递，支持试点、受控并发、分工核验和断点台账"
+  default_prompt: "使用 $download-paper-cx，检查既有申请后为指定论文检索全文或申请文献传递；批量时先试点，获授权后按多 Agent 分工推进并核验回执。"

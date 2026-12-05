@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+work/
+run/
+runs/
+outputs/
+private/
+*.local.json
+storage-state*.json
+cookies*.json
+*.png
+*.jpg
+*.jpeg
+*.pdf

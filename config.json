@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "edition": "public",
+  "default_email": null,
+  "timezone": "Asia/Shanghai",
+  "library_root": null,
+  "ledger_path": null,
+  "default_output_root": null,
+  "max_submissions_per_paper_per_day": 3,
+  "parallel_preparation_limit": 4,
+  "submission_concurrency": 1,
+  "pilot_first_for_batch": true
+}
